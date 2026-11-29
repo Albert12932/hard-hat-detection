@@ -1,0 +1,5 @@
+ultralytics==8.3.232
+fastapi==0.121.3
+uvicorn==0.38.0
+python-multipart==0.0.20
+mlflow-skinny==3.6.0

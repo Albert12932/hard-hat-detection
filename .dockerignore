@@ -1,0 +1,6 @@
+*
+!Dockerfile
+!requirements.txt
+!project.py
+!hardhat/
+!hardhat/*.py

@@ -1,0 +1,15 @@
+x-project: &project
+  build: .
+  image: hard-hat-project
+  volumes:
+    - ./data:/app/data
+    - ./runs:/app/runs
+services:
+  train:
+    <<: *project
+    profiles: [training]
+    command: ["python", "project.py", "train"]
+  api:
+    <<: *project
+    ports:
+      - "8000:8000"

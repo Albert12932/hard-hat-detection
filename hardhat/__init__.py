@@ -1,0 +1,1 @@
+"""Hard hat detection coursework."""
